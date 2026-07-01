@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="portal_invoice_html_pdf_button" inherit_id="account.portal_invoice_page">
+        <xpath expr="//a[hasclass('o_download_btn')]" position="after">
+            <a href="#"
+               role="button"
+               title="Download the on-screen preview (with logo &amp; address) as PDF"
+               class="btn btn-primary grg_download_html_pdf flex-grow-1">
+                <i class="fa fa-file-pdf-o"/> Download PDF (Preview)
+            </a>
+        </xpath>
+    </template>
+</odoo>
